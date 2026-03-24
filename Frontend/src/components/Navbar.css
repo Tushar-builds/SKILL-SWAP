@@ -1,0 +1,46 @@
+/* NAVBAR */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  padding: 0px 40px;
+  align-items: center;
+background: radial-gradient(circle at top, #0b0b1f, #050510);
+
+
+}
+.logo{
+    margin-top: 20px;
+}
+.logo-icon{
+  width: 25px;
+  height: 25px;
+
+}
+.nav-links a {
+  margin: 0 15px;
+  color: #aaa;
+  text-decoration: none;
+}
+
+.btn {
+  padding: 10px 18px;
+  border-radius: 25px;
+  border: none;
+  cursor: pointer;
+}
+
+.btn.primary {
+  background: linear-gradient(90deg, #7b5cff, #c86cff);
+  color: white;
+}
+
+.btn.ghost {
+  background: transparent;
+  border: 1px solid #444;
+  color: #ddd;
+}
+
+.btn.glass {
+  background: rgba(255, 255, 255, 0.1);
+  color: #ddd;
+}

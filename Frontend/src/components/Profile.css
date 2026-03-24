@@ -1,0 +1,246 @@
+.profile-page {
+  padding: 30px;
+  color: white;
+
+  min-height: 100vh;
+  background: radial-gradient(circle at top, #0b0f2a, #050816);
+}
+
+
+/* HEADER */
+.profile-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  text-align: left;
+}
+
+.profile-header h1 {
+  font-size: 32px;
+}
+
+.profile-header p {
+  color: #9ca3af;
+  margin-top: 5px;
+}
+
+.edit-btn {
+  padding: 10px 18px;
+  border-radius: 999px;
+  border: 1px solid #3b3f80;
+  background: transparent;
+  color: white;
+  cursor: pointer;
+}
+
+.profile-card-main {
+  width: 95%;
+  padding: 24px 28px;
+  border-radius: 18px;
+
+  /* exact dark gradient feel */
+  background: linear-gradient(135deg, #1a1333, #0b0f2a);
+
+  border: 1px solid rgba(130, 87, 255, 0.25);
+  color: white;
+}
+
+/* LEFT ALIGN EVERYTHING */
+.profile-left {
+  display: flex;
+  align-items: center;
+  gap: 18px; /* IMPORTANT: tight spacing like screenshot */
+}
+
+/* AVATAR */
+.profile-avatar {
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #6a5cff, #a855f7);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 28px;
+}
+
+/* TEXT BLOCK */
+.profile-info h2 {
+  margin: 0;
+  font-size: 26px;
+  font-weight: 600;
+}
+
+.profile-info p {
+  margin-top: 4px;
+  color: #9ca3af;
+  font-size: 15px;
+}
+
+/* META (credits + sessions) */
+.profile-meta {
+  margin-top: 10px;
+  display: flex;
+  gap: 20px;
+  font-size: 14px;
+  color: #cbd5f5;
+}
+/* SKILLS */
+.skills-section {
+  margin-top: 30px;
+  display: flex;
+  gap: 20px;
+}
+
+.skills-box {
+  flex: 1;
+  padding: 20px;
+  border-radius: 16px;
+  border: 1px solid #2a2f60;
+}
+
+.tags {
+  margin-top: 12px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.tags span {
+  padding: 8px 14px;
+  border-radius: 999px;
+  font-size: 13px;
+}
+
+.tags.green span {
+  background: rgba(34, 197, 94, 0.2);
+  color: #22c55e;
+}
+
+.tags.blue span {
+  background: rgba(59, 130, 246, 0.2);
+  color: #60a5fa;
+}
+
+/* STATS */
+.stats-grid {
+  margin-top: 30px;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.stat-card {
+  padding: 20px;
+  border-radius: 16px;
+  border: 1px solid #2a2f60;
+  text-align: left;
+}
+
+.stat-card h2 {
+  font-size: 28px;
+}
+
+.stat-card p {
+  color: #9ca3af;
+  margin-top: 5px;
+}
+
+/* REVIEWS */
+.reviews-section {
+  margin-top: 40px;
+}
+
+.reviews-section h2 {
+  margin-bottom: 20px;
+}
+
+.review-card {
+  display: flex;
+  justify-content: space-between;
+  padding: 18px;
+  border-radius: 16px;
+  border: 1px solid #2a2f60;
+  margin-bottom: 15px;
+}
+
+.review-left {
+  display: flex;
+  gap: 12px;
+}
+
+.avatar {
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #6a5cff, #a855f7);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.review-title {
+  color: #8b9cfb;
+  font-size: 13px;
+}
+
+.review-text {
+  color: #9ca3af;
+  font-size: 14px;
+  margin-top: 4px;
+}
+
+.review-right {
+  text-align: right;
+  font-size: 14px;
+  color: #facc15;
+}
+
+.review-right span {
+  display: block;
+  font-size: 12px;
+  color: #9ca3af;
+}
+
+/* FORM INPUTS */
+.profile-info input {
+  width: 100%;
+  margin-bottom: 12px;
+  padding: 12px 16px;
+  border-radius: 8px;
+  border: 1px solid #3b3f80;
+  background: rgba(20, 24, 62, 0.6);
+  color: white;
+  font-size: 15px;
+  font-family: inherit;
+  transition: all 0.3s ease;
+}
+
+.profile-info input:focus {
+  outline: none;
+  border-color: #8257ff;
+  background: rgba(20, 24, 62, 0.9);
+  box-shadow: 0 0 10px rgba(130, 87, 255, 0.3);
+}
+
+.profile-info input::placeholder {
+  color: #6b7280;
+}
+
+/* SAVE BUTTON */
+.profile-info .edit-btn {
+  width: 100%;
+  padding: 12px 18px;
+  margin-top: 8px;
+  background: linear-gradient(135deg, #6a5cff, #8257ff);
+  border: none;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.profile-info .edit-btn:hover {
+  background: linear-gradient(135deg, #7a6cff, #9367ff);
+  transform: translateY(-2px);
+}

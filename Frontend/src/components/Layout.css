@@ -1,0 +1,50 @@
+.layout {
+  display: flex;
+  min-height: 100vh;
+  background: #05050a;
+  color: white;
+}
+
+/* SIDEBAR */
+.sidebar {
+  width: 220px;
+  padding: 20px;
+  border-right: 1px solid rgba(255,255,255,0.08);
+}
+
+.logo {
+  font-weight: bold;
+  margin-bottom: 30px;
+  font-size: 18px;
+}
+
+.sidebar nav {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+/* LINKS */
+.sidebar a {
+  padding: 12px 15px;
+  border-radius: 12px;
+  text-decoration: none;
+  color: #aaa;
+  transition: 0.3s;
+}
+
+/* 🔥 ACTIVE LINK (AUTO HIGHLIGHT) */
+.sidebar a.active {
+  background: linear-gradient(135deg, #6a5cff, #a855f7);
+  color: white;
+}
+
+.sidebar a:hover {
+  background: rgba(255,255,255,0.05);
+}
+
+/* CONTENT */
+.content {
+  flex: 1;
+  padding: 30px;
+}
